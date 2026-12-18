@@ -9,6 +9,7 @@ Landing page (search / Scholar bait): https://gaoptimize.github.io/Dido/
 ## Files
 
 - [`dido_publication_review.pdf`](dido_publication_review.pdf) — consolidated review draft, 20 November 2026: least-variation implication, local control, and global obstructions
+- [`dido_roundtable_review_2026-12-18.pdf`](dido_roundtable_review_2026-12-18.pdf) — roundtable review (18 December 2026): mathematical core sign-off, scope boundaries, and numerical reconciliation items
 - [`dido_overview.pdf`](dido_overview.pdf) — Dido's Problem: Technical Overview
 - [`dido_audit.pdf`](dido_audit.pdf) — audit of hypotheses and possible broader solutions (working research note)
 - [`dido_obstructions.pdf`](dido_obstructions.pdf) — precise obstructions to a universal boundary-based solution (working proof note)
